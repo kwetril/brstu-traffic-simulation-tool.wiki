@@ -8,3 +8,4 @@ This coordinates are used to display objects on the map.
  - [Choosing the right map projection](https://source.opennews.org/en-US/learning/choosing-right-map-projection/)
  - [Habrahabr: About Google Web Mercator](https://habrahabr.ru/post/239251/)
  - [Wikipedia: About Web Mercator](https://en.wikipedia.org/wiki/Web_Mercator)
+ - [GeoTools Coordinate Reference System](http://docs.geotools.org/latest/tutorials/geometry/geometrycrs.html)
